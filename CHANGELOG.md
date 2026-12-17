@@ -1,3 +1,8 @@
+#### 3.4.0: Release
+
+ - Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#202)
+ - Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#200)
+
 #### 3.3.2: Release
 
 
